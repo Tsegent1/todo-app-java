@@ -1,0 +1,7 @@
+# Java compiled files
+*.class
+
+# IntelliJ files
+.idea/
+*.iml
+
